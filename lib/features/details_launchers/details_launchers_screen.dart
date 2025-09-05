@@ -137,7 +137,7 @@ class _LaunchInfoCard extends StatelessWidget {
                 const Icon(Icons.schedule, size: 20),
                 const SizedBox(width: 8),
                 Text(
-                  'Дата: ${_formatDateTime(launch.dateUtc)}',
+                  'Дата: ${launch.formatDateTime()}',
                   style: Theme.of(context).textTheme.bodyLarge,
                 ),
               ],
@@ -163,11 +163,6 @@ class _LaunchInfoCard extends StatelessWidget {
         ),
       ),
     );
-  }
-
-  /// Форматирует дату и время для отображения
-  String _formatDateTime(DateTime date) {
-    return '${date.day.toString().padLeft(2, '0')}.${date.month.toString().padLeft(2, '0')}.${date.year} ${date.hour.toString().padLeft(2, '0')}:${date.minute.toString().padLeft(2, '0')} UTC';
   }
 }
 

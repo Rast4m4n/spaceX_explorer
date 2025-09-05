@@ -172,7 +172,7 @@ class _LaunchCard extends StatelessWidget {
           style: const TextStyle(fontWeight: FontWeight.bold),
         ),
         subtitle: Text(
-          'Дата: ${_formatDate(launch.dateUtc)}',
+          'Дата: ${launch.formatDate()}',
           style: Theme.of(context).textTheme.bodySmall,
         ),
         trailing: const Icon(Icons.arrow_forward_ios),
@@ -186,10 +186,5 @@ class _LaunchCard extends StatelessWidget {
         },
       ),
     );
-  }
-
-  /// Форматирует дату для отображения
-  String _formatDate(DateTime date) {
-    return '${date.day.toString().padLeft(2, '0')}.${date.month.toString().padLeft(2, '0')}.${date.year}';
   }
 }

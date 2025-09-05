@@ -31,4 +31,14 @@ class LaunchModel {
     this.launchpadId,
     this.details,
   });
+
+  /// Форматирует дату для отображения
+  String formatDate() {
+    return '${dateUtc.day.toString().padLeft(2, '0')}.${dateUtc.month.toString().padLeft(2, '0')}.${dateUtc.year}';
+  }
+
+  /// Форматирует дату и время для отображения
+  String formatDateTime() {
+    return '${dateUtc.day.toString().padLeft(2, '0')}.${dateUtc.month.toString().padLeft(2, '0')}.${dateUtc.year} ${dateUtc.hour.toString().padLeft(2, '0')}:${dateUtc.minute.toString().padLeft(2, '0')} UTC';
+  }
 }
